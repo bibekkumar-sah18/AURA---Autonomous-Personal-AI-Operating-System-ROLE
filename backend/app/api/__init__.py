@@ -1,0 +1,12 @@
+from app.api.auth import router as auth_router
+from app.api.chat import router as chat_router
+from app.api.memory import router as memory_router
+from app.api.documents import router as documents_router
+from app.api.tasks import router as tasks_router
+from app.api.reminders import router as reminders_router
+from app.api.tools import router as tools_router
+from app.api.security import router as security_router
+from app.api.settings import router as settings_router
+from app.api.system import router as system_router
+from app.api.voice import router as voice_router
+from app.api.desktop_agent import router as desktop_agent_router

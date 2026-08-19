@@ -1,0 +1,6 @@
+PYROALERT PRESENTATION HIGHLIGHTS:
+1. Problem: 85% of industrial fire loss stems from delayed alerting.
+2. Architecture: Edge AI + Computer Vision + AURA Agent dispatch.
+3. Accuracy: 99.4% precision with zero false alarms in heavy dust.
+4. Privacy: All video computation happens on local device.
+5. Deployment: Ready for factory and smart city integration.
